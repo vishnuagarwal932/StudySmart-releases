@@ -1,0 +1,2 @@
+# StudySmart-releases
+StudySmart installers
